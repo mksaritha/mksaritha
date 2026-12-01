@@ -4,6 +4,8 @@
 
 **Full-stack developer: Java/Spring Boot and React**
 
+📍 Atlanta, GA (US Eastern) · 🟢 Open to remote contract & full-time opportunities
+
 I build end-to-end web applications — from secure REST APIs and role-based auth
 to responsive UIs. I'm comfortable owning a feature from database schema all the
 way to a deployed, production-ready interface.
@@ -34,8 +36,13 @@ way to a deployed, production-ready interface.
 - ServiceNow, Jira, Miro, Confluence
 - Bot integrations, Agentic AI solutions
 
-**AI assistants & integrations**
-- Claude, ChatGPT, Gemini — AI-driven solutions and integrations
+**AI & agentic solutions**
+- Claude (Anthropic), ChatGPT (OpenAI), Gemini (Google) — used as coding copilots,
+  chat assistants, and embedded helpers
+- Agentic workflows: multi-step tool use, RAG over internal docs, bot integrations
+  (Slack/Teams), automated triage and summarization
+- AI-driven integrations: LLM-backed features inside Spring Boot services,
+  prompt engineering, evaluation, and guardrails
 
 ## What I take on
 
@@ -58,6 +65,22 @@ way to a deployed, production-ready interface.
 - ✅ Meaningful commit messages and a clean, layered folder structure
 - ✅ No secrets committed (DB credentials via env vars)
 - ✅ Feature-flagged releases so half-finished work never ships
+
+
+## GitHub at a glance
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=mksaritha&show_icons=true&theme=default)
+![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mksaritha&layout=compact)
+
+## Links
+
+- LinkedIn: https://www.linkedin.com/in/mksaritha
+- Portfolio: https://mksaritha.dev
+
+
+## Certifications
+
+- (Add your certifications here, e.g. AWS Certified Developer, GCP Professional)
 
 ## Contact
 
