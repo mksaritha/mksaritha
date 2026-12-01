@@ -39,6 +39,14 @@ way to a deployed, production-ready interface.
   super-admin CRUD module space gated by feature flags, donor carousel, and
   parent volunteering self-service.
 
+## Reliability & professionalism
+
+- ✅ Automated test suite (JUnit 5 + Spring Boot test slices)
+- ✅ GitHub Actions CI/CD (Docker build → GHCR, release on tags)
+- ✅ Meaningful commit messages and a clean, layered folder structure
+- ✅ No secrets committed (DB credentials via env vars)
+- ✅ Feature-flagged releases so half-finished work never ships
+
 ## Contact
 
 - Email: contact@mksaritha.dev
