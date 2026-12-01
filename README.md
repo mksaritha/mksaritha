@@ -4,7 +4,7 @@
 
 **Full-stack developer: Java/Spring Boot and React**
 
-📍 Atlanta, GA (US Eastern) · 🟢 Open to remote contract & full-time opportunities
+📍 Atlanta, GA (US Eastern) · 🟢 Open to remote contract & free lancing opportunities
 
 I build end-to-end web applications — from secure REST APIs and role-based auth
 to responsive UIs. I'm comfortable owning a feature from database schema all the
