@@ -50,6 +50,7 @@ way to a deployed, production-ready interface.
 - Full-stack features: registration, volunteering portals, donor/ledger modules
 - Database design (normalized schemas, FK constraints, CHECK constraints)
 - Caching, feature-flagged module releases, and production deployments
+- React UI development: components, state management, API integration, responsive layouts
 
 ## Featured project
 
