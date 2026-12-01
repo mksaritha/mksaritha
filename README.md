@@ -10,20 +10,32 @@ way to a deployed, production-ready interface.
 
 ## Tech stack
 
-**Backend**
-- Java 21, Spring Boot 3.4 (Web MVC, Security, Data JPA, Validation, Mail)
-- Spring Security with role-based authorization (`ROLE_SUPER_ADMIN`, etc.)
-- Spring Data JPA + Hibernate, PostgreSQL
-- Caffeine caching, Thymeleaf server-side rendering
+**Languages & frameworks**
+- Groovy, Java (Java 21), Spring Boot 3.4, Spring Security, Spring Data JPA
+- React, JavaScript/TypeScript, HTML5, CSS3, AG Grid
 
-**Frontend**
-- React, JavaScript/TypeScript, HTML5, CSS3
-- Plain-DOM interactivity where a framework is overkill (IIFEs, no build step)
+**Data & storage**
+- PostgreSQL, BigQuery, JPA/Hibernate
 
-**DevOps & tooling**
-- Gradle, Docker (multi-stage builds), Render, GitHub Actions (GHCR)
-- PostgreSQL migrations via declarative SQL, psql
-- Git, GitHub, VS Code
+**DevOps & CI/CD**
+- Gradle, Maven, GitHub Actions, TeamCity
+- Docker, Jib (container image builds), Kubernetes
+- Terraform (infrastructure as code), Unix shell scripting
+- Spinnaker (continuous delivery), Google Cloud Platform (GCP)
+
+**Observability & quality**
+- Grafana, AppDynamics, PagerDuty (incident alerting)
+- SonarQube (static analysis), Qwiet AI (SAST), JaCoCo (code coverage)
+
+**Security & identity**
+- Spring Security, PingFederate (SSO/identity federation), Middleware proxy
+
+**Enterprise tooling**
+- ServiceNow, Jira, Miro, Confluence
+- Bot integrations, Agentic AI solutions
+
+**AI assistants & integrations**
+- Claude, ChatGPT, Gemini — AI-driven solutions and integrations
 
 ## What I take on
 
