@@ -20,8 +20,6 @@ UI.
 - [ssts-integrated-webapp](https://github.com/mksaritha/ssts-integrated-webapp) —
   Spring Boot + Thymeleaf school portal with role-based dashboards and
   super-admin CRUD modules.
-- [ssts-integrated-webapp (legacy)](https://github.com/mahemanik-art/ssts-integrated-webapp) —
-  earlier iteration of the same portal.
 
 ## Contact
 
