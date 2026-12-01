@@ -46,7 +46,7 @@ way to a deployed, production-ready interface.
 
 ## What I take on
 
-- React UI development: components, state management, API integration, responsive layouts
+- React UI development: components, state management, API integration, responsive layouts, micro-frontend architecture, module federation, middleware proxy
 - Spring Boot backends with authentication, role dashboards, and admin panels
 - Full-stack features: registration, volunteering portals, donor/ledger modules
 - Database design (normalized schemas, FK constraints, CHECK constraints)
